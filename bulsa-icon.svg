@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#1a0828"/>
+      <stop offset="50%"  stop-color="#6a0a20"/>
+      <stop offset="100%" stop-color="#c84010"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#1a0828"/>
+      <stop offset="50%"  stop-color="#8a1a28"/>
+      <stop offset="100%" stop-color="#e8700a"/>
+    </linearGradient>
+    <linearGradient id="jbody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#f0c840"/>
+      <stop offset="25%"  stop-color="#e03808"/>
+      <stop offset="100%" stop-color="#980808"/>
+    </linearGradient>
+    <linearGradient id="jroof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#f8d840"/>
+      <stop offset="100%" stop-color="#c09010"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#f0f4f8"/>
+      <stop offset="100%" stop-color="#607080"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="30%" cy="100%" r="70%">
+      <stop offset="0%"   stop-color="#ffb820" stop-opacity="0.8"/>
+      <stop offset="50%"  stop-color="#e05010" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#1a0828" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#ffe060" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#e05010" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="512" height="512" rx="110" ry="110" fill="url(#sky)"/>
+  <rect width="512" height="512" rx="110" ry="110" fill="url(#sun)"/>
+
+  <!-- Stars -->
+  <circle cx="80"  cy="60"  r="2.5" fill="#ffe8c0" opacity="0.8"/>
+  <circle cx="200" cy="38"  r="2"   fill="#ffe8c0" opacity="0.7"/>
+  <circle cx="340" cy="55"  r="2.5" fill="#ffe8c0" opacity="0.8"/>
+  <circle cx="440" cy="40"  r="2"   fill="#ffe8c0" opacity="0.7"/>
+  <circle cx="130" cy="95"  r="1.5" fill="#ffb860" opacity="0.6"/>
+  <circle cx="400" cy="80"  r="1.5" fill="#ffb860" opacity="0.6"/>
+
+  <!-- Palm tree left -->
+  <line x1="55" y1="512" x2="72" y2="260" stroke="#1a0c06" stroke-width="14" stroke-linecap="round"/>
+  <!-- Fronds -->
+  <path d="M72,260 Q28,232 0,248"  fill="none" stroke="#0a2006" stroke-width="10" stroke-linecap="round"/>
+  <path d="M72,260 Q44,228 24,220" fill="none" stroke="#0a2006" stroke-width="8"  stroke-linecap="round"/>
+  <path d="M72,260 Q70,220 58,200" fill="none" stroke="#0a2006" stroke-width="8"  stroke-linecap="round"/>
+  <path d="M72,260 Q100,222 118,212" fill="none" stroke="#0a2006" stroke-width="8" stroke-linecap="round"/>
+  <path d="M72,260 Q108,248 130,256" fill="none" stroke="#0a2006" stroke-width="8" stroke-linecap="round"/>
+  <!-- Highlight fronds -->
+  <path d="M72,260 Q28,232 0,248"  fill="none" stroke="#1a4010" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M72,260 Q100,222 118,212" fill="none" stroke="#1a4010" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="76" cy="266" r="8" fill="#1a0c06" opacity="0.9"/>
+
+  <!-- Palm tree right -->
+  <line x1="457" y1="512" x2="440" y2="268" stroke="#1a0c06" stroke-width="14" stroke-linecap="round"/>
+  <path d="M440,268 Q484,240 512,256" fill="none" stroke="#0a2006" stroke-width="10" stroke-linecap="round"/>
+  <path d="M440,268 Q468,236 488,228" fill="none" stroke="#0a2006" stroke-width="8"  stroke-linecap="round"/>
+  <path d="M440,268 Q442,228 454,208" fill="none" stroke="#0a2006" stroke-width="8"  stroke-linecap="round"/>
+  <path d="M440,268 Q412,230 394,220" fill="none" stroke="#0a2006" stroke-width="8"  stroke-linecap="round"/>
+  <path d="M440,268 Q404,256 382,262" fill="none" stroke="#0a2006" stroke-width="8"  stroke-linecap="round"/>
+  <path d="M440,268 Q484,240 512,256" fill="none" stroke="#1a4010" stroke-width="5"  stroke-linecap="round" opacity="0.7"/>
+  <path d="M440,268 Q412,230 394,220" fill="none" stroke="#1a4010" stroke-width="4"  stroke-linecap="round" opacity="0.7"/>
+  <circle cx="436" cy="274" r="8" fill="#1a0c06" opacity="0.9"/>
+
+  <!-- Road -->
+  <rect x="0" y="450" width="512" height="62" rx="0" fill="#120806"/>
+  <rect x="0" y="450" width="512" height="5"  fill="#b89020" opacity="0.3"/>
+  <line x1="60"  y1="472" x2="120" y2="472" stroke="#c8a020" stroke-width="3" stroke-dasharray="45 30" opacity="0.45"/>
+  <line x1="200" y1="472" x2="320" y2="472" stroke="#c8a020" stroke-width="3" stroke-dasharray="45 30" opacity="0.45"/>
+  <line x1="400" y1="472" x2="460" y2="472" stroke="#c8a020" stroke-width="3" stroke-dasharray="45 30" opacity="0.45"/>
+
+  <!-- JEEPNEY — centrepiece -->
+  <g filter="url(#shadow)">
+    <!-- Roof -->
+    <rect x="122" y="318" width="290" height="26" rx="5" fill="url(#jroof)"/>
+    <rect x="122" y="317" width="290" height="5"  rx="2" fill="url(#chrome)" opacity="0.85"/>
+    <rect x="122" y="340" width="290" height="4"  rx="2" fill="url(#chrome)" opacity="0.7"/>
+    <!-- Roof rack -->
+    <rect x="138" y="310" width="258" height="10" rx="3" fill="#b08010" opacity="0.6"/>
+    <!-- Body -->
+    <rect x="120" y="342" width="292" height="112" rx="6" fill="url(#jbody)"/>
+    <!-- Hood — extended snout -->
+    <path d="M120,348 L82,358 L80,406 L120,414 Z" fill="#c02006" opacity="0.95"/>
+    <!-- Hood chrome grill -->
+    <rect x="80" y="370" width="10" height="32" rx="2" fill="url(#chrome)" opacity="0.9"/>
+    <line x1="80" y1="375" x2="90" y2="375" stroke="#d0e0f0" stroke-width="1.5" opacity="0.6"/>
+    <line x1="80" y1="381" x2="90" y2="381" stroke="#d0e0f0" stroke-width="1.5" opacity="0.6"/>
+    <line x1="80" y1="387" x2="90" y2="387" stroke="#d0e0f0" stroke-width="1.5" opacity="0.6"/>
+    <line x1="80" y1="393" x2="90" y2="393" stroke="#d0e0f0" stroke-width="1.5" opacity="0.6"/>
+    <!-- Headlights + glow -->
+    <circle cx="86" cy="372" r="10" fill="#ffe860" opacity="0.95"/>
+    <circle cx="86" cy="372" r="6"  fill="#ffffff"  opacity="0.9"/>
+    <circle cx="86" cy="372" r="28" fill="url(#glow)"  opacity="0.6"/>
+    <circle cx="86" cy="400" r="6"  fill="#e84010" opacity="0.9"/>
+    <!-- Rear -->
+    <path d="M412,348 L440,358 L440,414 L412,420 Z" fill="#880808" opacity="0.95"/>
+    <rect x="438" y="362" width="8" height="36" rx="2" fill="url(#chrome)" opacity="0.85"/>
+    <circle cx="442" cy="370" r="6" fill="#e84010" opacity="0.9"/>
+    <!-- Passenger windows -->
+    <rect x="110" y="320" width="268" height="20" rx="3" fill="#080c18" opacity="0.88"/>
+    <rect x="113" y="322" width="60"  height="16" rx="2" fill="#ffc840" opacity="0.22"/>
+    <rect x="176" y="322" width="60"  height="16" rx="2" fill="#ffc840" opacity="0.18"/>
+    <rect x="239" y="322" width="60"  height="16" rx="2" fill="#ffc840" opacity="0.22"/>
+    <rect x="302" y="322" width="60"  height="16" rx="2" fill="#ffc840" opacity="0.18"/>
+    <line x1="175" y1="320" x2="175" y2="340" stroke="#c81808" stroke-width="2" opacity="0.6"/>
+    <line x1="238" y1="320" x2="238" y2="340" stroke="#c81808" stroke-width="2" opacity="0.6"/>
+    <line x1="301" y1="320" x2="301" y2="340" stroke="#c81808" stroke-width="2" opacity="0.6"/>
+    <!-- Side panel art — sunburst -->
+    <rect x="128" y="350" width="68" height="96" rx="2" fill="#a01808" opacity="0.75"/>
+    <circle cx="162" cy="398" r="28" fill="none" stroke="#f0c030" stroke-width="2"   opacity="0.65"/>
+    <circle cx="162" cy="398" r="16" fill="none" stroke="#e89010" stroke-width="1.5" opacity="0.55"/>
+    <line x1="162" y1="370" x2="162" y2="426" stroke="#f0c030" stroke-width="1.2" opacity="0.5"/>
+    <line x1="134" y1="398" x2="190" y2="398" stroke="#f0c030" stroke-width="1.2" opacity="0.5"/>
+    <line x1="142" y1="378" x2="182" y2="418" stroke="#f0c030" stroke-width="0.8" opacity="0.4"/>
+    <line x1="182" y1="378" x2="142" y2="418" stroke="#f0c030" stroke-width="0.8" opacity="0.4"/>
+    <!-- Diamond panel -->
+    <rect x="198" y="350" width="72" height="96" rx="2" fill="#880c08" opacity="0.75"/>
+    <polygon points="234,366 256,388 234,410 212,388" fill="none" stroke="#f0c030" stroke-width="2" opacity="0.6"/>
+    <polygon points="234,380 252,398 234,416 216,398" fill="none" stroke="#e89010" stroke-width="1.5" opacity="0.5"/>
+    <!-- Horse panel -->
+    <rect x="272" y="350" width="72" height="96" rx="2" fill="#a01808" opacity="0.75"/>
+    <path d="M290,372 Q302,356 318,360 Q328,357 330,367 Q332,378 322,383 L320,408 L308,408 L310,383 Q300,381 290,372Z"
+          fill="#f0c030" opacity="0.72"/>
+    <circle cx="322" cy="362" r="7" fill="#f0c030" opacity="0.68"/>
+    <!-- Stripes panel -->
+    <rect x="346" y="350" width="66" height="96" rx="2" fill="#880c08" opacity="0.75"/>
+    <line x1="346" y1="368" x2="412" y2="368" stroke="#f0c030" stroke-width="3"   opacity="0.55"/>
+    <line x1="346" y1="384" x2="412" y2="384" stroke="#e89010" stroke-width="2"   opacity="0.5"/>
+    <line x1="346" y1="400" x2="412" y2="400" stroke="#f0c030" stroke-width="1.5" opacity="0.4"/>
+    <line x1="346" y1="416" x2="412" y2="416" stroke="#e89010" stroke-width="2"   opacity="0.5"/>
+    <line x1="346" y1="432" x2="412" y2="432" stroke="#f0c030" stroke-width="3"   opacity="0.55"/>
+    <!-- Chrome trim -->
+    <line x1="120" y1="348" x2="412" y2="348" stroke="url(#chrome)" stroke-width="4" opacity="0.8"/>
+    <line x1="120" y1="453" x2="412" y2="453" stroke="url(#chrome)" stroke-width="4" opacity="0.8"/>
+    <!-- Wheels -->
+    <circle cx="168" cy="454" r="28" fill="#0e0a06" stroke="url(#chrome)" stroke-width="4"/>
+    <circle cx="168" cy="454" r="18" fill="#0a0806" stroke="#181408" stroke-width="1"/>
+    <circle cx="168" cy="454" r="8"  fill="url(#chrome)" opacity="0.85"/>
+    <line x1="168" y1="430" x2="168" y2="478" stroke="#282010" stroke-width="2.5" opacity="0.7"/>
+    <line x1="144" y1="454" x2="192" y2="454" stroke="#282010" stroke-width="2.5" opacity="0.7"/>
+    <line x1="151" y1="437" x2="185" y2="471" stroke="#282010" stroke-width="2" opacity="0.6"/>
+    <line x1="185" y1="437" x2="151" y2="471" stroke="#282010" stroke-width="2" opacity="0.6"/>
+    <circle cx="360" cy="454" r="28" fill="#0e0a06" stroke="url(#chrome)" stroke-width="4"/>
+    <circle cx="360" cy="454" r="18" fill="#0a0806" stroke="#181408" stroke-width="1"/>
+    <circle cx="360" cy="454" r="8"  fill="url(#chrome)" opacity="0.85"/>
+    <line x1="360" y1="430" x2="360" y2="478" stroke="#282010" stroke-width="2.5" opacity="0.7"/>
+    <line x1="336" y1="454" x2="384" y2="454" stroke="#282010" stroke-width="2.5" opacity="0.7"/>
+    <line x1="343" y1="437" x2="377" y2="471" stroke="#282010" stroke-width="2" opacity="0.6"/>
+    <line x1="377" y1="437" x2="343" y2="471" stroke="#282010" stroke-width="2" opacity="0.6"/>
+    <!-- Mirror -->
+    <rect x="70" y="356" width="12" height="9" rx="2" fill="url(#chrome)" opacity="0.9"/>
+    <line x1="76" y1="356" x2="80" y2="348" stroke="#c8a020" stroke-width="1.2" opacity="0.7"/>
+  </g>
+
+  <!-- Parol star top centre -->
+  <g>
+    <circle cx="256" cy="130" r="48" fill="url(#glow)" opacity="0.55"/>
+    <polygon points="256,94 265,118 290,118 270,133 278,158 256,143 234,158 242,133 222,118 247,118"
+             fill="#1a0c04" stroke="#f0d030" stroke-width="2" opacity="0.95"/>
+    <polygon points="256,108 263,124 280,124 267,133 272,150 256,140 240,150 245,133 232,124 249,124"
+             fill="#fff070" opacity="0.9"/>
+    <circle cx="256" cy="130" r="10" fill="#ffe840" opacity="0.95"/>
+    <circle cx="256" cy="130" r="5"  fill="#ffffff"  opacity="0.85"/>
+    <!-- Tassels -->
+    <line x1="248" y1="160" x2="242" y2="178" stroke="#c81808" stroke-width="2" opacity="0.8"/>
+    <line x1="256" y1="160" x2="256" y2="182" stroke="#e8a010" stroke-width="2" opacity="0.8"/>
+    <line x1="264" y1="160" x2="270" y2="178" stroke="#c81808" stroke-width="2" opacity="0.8"/>
+    <circle cx="242" cy="180" r="4" fill="#c81808" opacity="0.8"/>
+    <circle cx="256" cy="184" r="4" fill="#e8a010" opacity="0.8"/>
+    <circle cx="270" cy="180" r="4" fill="#c81808" opacity="0.8"/>
+  </g>
+
+  <!-- App name — BULSA -->
+  <text x="256" y="300" text-anchor="middle"
+        font-family="Georgia, serif" font-size="62" font-weight="700"
+        font-style="italic" fill="#f0d060"
+        style="filter: drop-shadow(0 2px 8px rgba(0,0,0,0.8))">Bulsa</text>
+
+  <!-- Subtle border -->
+  <rect width="512" height="512" rx="110" ry="110"
+        fill="none" stroke="#f0c840" stroke-width="3" opacity="0.25"/>
+</svg>
